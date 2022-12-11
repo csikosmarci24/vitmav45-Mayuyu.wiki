@@ -34,7 +34,7 @@ We use this information for training, after transforming the string values to in
 ### ATC codes
 As [described by WHO](https://www.who.int/tools/atc-ddd-toolkit/atc-classification), this code is a concatenation of 5 different codes. We split the code into its components, and transform them to integers. We then use the 5 codes during training.
 ### Categories
-This field is very tricky to interpret, as there are ~6500 different values in the dataset. However, some values are very similar to each other, like `Antibodies`, `Antibodies, Monoclonal` and `Antibodies, Monoclonal, Humanized`. At first, we chose to ignore this field in the dataset, because it is very challenging to extract meaningful information out of these categories (doing so would involve understanding these categories. For example, is `Antibodies, Monoclonal` a subcategory of `Antibodies`, or `Monoclonal` is a different category).
+This field is very tricky to interpret, as there are ~6500 different values in the dataset. However, some values are very similar to each other, like `Antibodies`, `Antibodies, Monoclonal` and `Antibodies, Monoclonal, Humanized`. We chose to ignore this field in the dataset for now, because it is very challenging to extract meaningful information out of these categories (doing so would involve understanding these categories. For example, is `Antibodies, Monoclonal` a subcategory of `Antibodies`, or `Monoclonal` is a different category).
 ### Inchi and Inchikey
 We don't think that these values contain valuable information for the model.
 ### Description
